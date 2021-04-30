@@ -4,4 +4,4 @@ Pri uključenju igrice prvi ekran koji dočeka igrača je izbornik u kojem igra�
 
 ### Postavke
 
-Igrač ima mogućnost pristupit postavkama dok je u izborniku, te tijekom same igrice. U postavkama igrač može namjestiti jačinu zvuka.
+Igrač ima mogućnost pristupiti postavkama dok je u izborniku, te tijekom same igrice. U postavkama igrač može namjestiti jačinu zvuka.

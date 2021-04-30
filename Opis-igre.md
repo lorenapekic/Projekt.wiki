@@ -1,0 +1,1 @@
+_Whiskered Away_ je _roguelike_ tip igre u kojoj igrač upravlja likom i istražuje mnogobrojne sobe pune neprijatelja i raznolikih predmeta.

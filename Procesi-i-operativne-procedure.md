@@ -1,4 +1,4 @@
-Sastanci među članovima redovito se održavaju tri puta tjedno, u termine koji odgovaraju svim članovima koji su potrebni na zadanom sastanku. Sljedeća tablica opisuje pojedine sastanke koji se vrše tijekom tjedna, njihov cilj, vrijeme izvođenja, platforma i način na koji se izvodi te sudionici koji su dužni biti prisutni na sastanku.
+Sastanci među članovima redovito se održavaju tri puta tjedno, u terminima koji odgovaraju svim članovima koji su potrebni na zadanom sastanku. Sljedeća tablica opisuje pojedine sastanke koji se vrše tijekom tjedna, njihov cilj, vrijeme izvođenja, platforma i način na koji se izvodi te sudionici koji su dužni biti prisutni na sastanku.
 
 | Cilj sastanka | Vrijeme | Platforma | Sudionici |
 | ------------- | ------------- | ------------- | ------------- |

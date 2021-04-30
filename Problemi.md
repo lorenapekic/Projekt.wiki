@@ -1,0 +1,1 @@
+Ova se stranica odnosi na dokumentiranje problema na koje naiđemo tijekom našeg rada na kodu za projekt.

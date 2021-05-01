@@ -13,10 +13,15 @@ Sastanci među članovima redovito se održavaju tri puta tjedno, u terminima ko
 
 # WBS stablo
 
+<details>
+<summary>Prikaži</summary>
 <a href="WBS stablo"><img src="https://user-images.githubusercontent.com/46602207/116788297-139a3400-aaa9-11eb-9bde-4e3f1aa6b355.jpg" height="800" width="1000" ></a><p>
+</details>
 
 # PERT dijagram
 
+<details>
+<summary>Prikaži</summary>
 <a href="PERT dijagram"><img src="https://user-images.githubusercontent.com/46602207/116788618-e484c200-aaaa-11eb-8391-173719219731.png" height="400" width="600" ></a><p>
 
 Ovdje je prikazana PERT tablica sa predviđenim vremenom za svaki pojedini zadatak. Ukupno trajanje rada na projektu iznosilo bi 175 sati, u slučaju bez kašnjenja na zadacima.
@@ -35,14 +40,19 @@ Ovdje je prikazana PERT tablica sa predviđenim vremenom za svaki pojedini zadat
 | J | Programiranje interakcije s predmetima | 20h | 36 | 56 | * | C, D, F |
 | K | Programiranje mogućnosti pauziranja i nastavljanja | 3h | 33 | 36 |  | D, G |
 | L | Snimanje/pronalaženje i ukomponiranje zvučnih efekata | 24h | 56 | 80 | * | H, I, J, K |
+</details>
 
 # Use case dijagram
-
+<details>
+<summary>Prikaži</summary>
 <a href="Use case dijagram"><img src="https://user-images.githubusercontent.com/46602207/116789350-af7a6e80-aaae-11eb-8d73-f35aed958a10.jpg"  ></a><p>
+</details>
 
 # Class dijagram
-
-![Class dijagram](https://user-images.githubusercontent.com/77245673/116794168-5967f400-aacb-11eb-9467-f6efaf1ff6d3.png)
+<details>
+<summary>Prikaži</summary>
+<a href="Class dijagram"><img src="https://user-images.githubusercontent.com/77245673/116794168-5967f400-aacb-11eb-9467-f6efaf1ff6d3.png"></a>
+</details>
 
 # Tehničko oblikovanje
 ### Arhitektonski obrazac

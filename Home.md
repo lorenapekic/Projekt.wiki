@@ -1,3 +1,11 @@
-Welcome to the Projekt wiki!
+# Welcome to the Projekt wiki!
 
-Na ovoj stranici prikazan je sadržaj naše dokumentacije za računalnu igricu _Whiskered Away_.
+Cilj projekta je izrada _roguelike_ računalne igrice _Whiskered Away_ u sklopu kolegija "Programsko inženjerstvo".
+
+# Sadržaj
+
+* [[Opis igre| Opis igre]]
+* [[Izbornik i postavke| Izbornik i postavke]]
+* [[Procesi i operativne procedure| Procesi i operativne procedure]]
+* [[Članovi i zaduženja| Članovi i zaduženja]]
+* [[Problemi| Problemi]]

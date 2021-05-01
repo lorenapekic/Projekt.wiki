@@ -6,5 +6,5 @@
 | David Mirošević | programiranje, glazba |
 | Lorena Pekić | programiranje, dizajn, animacija, dokumentacija |
 | Rea Prpić | programiranje |
-| Anamaria Vargić | programiranje, dokumentacija |
+| Anamaria Vargić | programiranje |
 

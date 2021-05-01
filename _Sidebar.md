@@ -2,8 +2,8 @@ Sadržaj:
 
 - [[Uvod|Home]]
 - [[Opis igre]]
-  - [[Zahtjevi|Zahtjevi]]
-  - [[Alati|Alati]]
-- [[Procesi i operativne procedure]]
+  - [[Zahtjevi]]
+  - [[Alati]]
+- [[Procesi, operativne procedure i tehničko oblikovanje]]
   - [[Članovi i zaduženja]]
 - [[Problemi]]

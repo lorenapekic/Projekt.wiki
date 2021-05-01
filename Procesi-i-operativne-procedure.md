@@ -38,4 +38,6 @@ Ovdje je prikazana PERT tablica sa predviđenim vremenom za svaki pojedini zadat
 
 # Use case dijagram
 
+<a href="Use case dijagram"><img src="https://user-images.githubusercontent.com/46602207/116789350-af7a6e80-aaae-11eb-8d73-f35aed958a10.jpg"  ></a><p>
+
 # Class dijagram

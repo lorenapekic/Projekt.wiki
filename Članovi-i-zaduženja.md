@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | Filip Kočić | programiranje |
 | David Mirošević | programiranje, glazba |
-| Lorena Pekić | programiranje, dizajn, animacija |
+| Lorena Pekić | programiranje, dizajn, animacija, dokumentacija |
 | Rea Prpić | programiranje |
-| Anamaria Vargić | programiranje |
+| Anamaria Vargić | programiranje, dokumentacija |
 

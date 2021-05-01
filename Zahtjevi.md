@@ -23,4 +23,4 @@ Glavni lik, kao i svaki od generiranih neprijatelja, sadrži određen broj bodov
 ## Trgovina
 
 ## Game over zaslon
-Kada glavni lik izgubi sve svoje bodove zdravlja, igrač izgubi igricu te mu se pojavi _Game over_ zaslon. Na ovom zaslonu prikažu se dva izbora igraču - "Play again" i "Exit". Ako igrač klikne na "Play again", prikazat će mu se glavni izbornik gdje će moći ponovno pokrenuti igricu. U suprotnom, ako igrač se odluči za gumb "Exit", on će izaći iz igrice.
+Kada glavni lik izgubi sve svoje bodove zdravlja, igrač izgubi igricu te mu se pojavi _Game over_ zaslon. Isti se zaslon pojavi i u slučaju da igrač pobjedi igricu, odnosno glavni lik uspije doći do zadnje sobe u kojoj ubi glavnog neprijatelja. Na ovom zaslonu prikažu se dva izbora igraču - "Play again" i "Exit". Ako igrač klikne na "Play again", prikazat će mu se glavni izbornik gdje će moći ponovno pokrenuti igricu. U suprotnom, ako igrač se odluči za gumb "Exit", on će izaći iz igrice.

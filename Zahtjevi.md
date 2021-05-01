@@ -17,3 +17,10 @@ Inventar predstavlja funkciju kojom igrač tijekom igre može spremiti određeni
 
 ## Sistem zdravlja
 Glavni lik, kao i svaki od generiranih neprijatelja, sadrži određen broj bodova koji predstavljaju njegovo zdravlje. Kada glavni lik primi udarac, njegovi bodovi zdravlja (HP - _health points_) se smanje za broj bodova koji predstavlja jačinu napada tog neprijatelja. Isto tako vrijedi da kada glavni lik udari neprijatelja, njegov HP će se smanjiti za broj bodova koji predstavlja jačinu napada oružja koji glavni lik trenutno ima opremljenog. Kada broj HP-a glavnog lika dostigne nulu, tada on "umre", tj. igrač izgubi igricu i pojavi mu se _Game over_ zaslon. Cilj igre je izbjeći taj scenarij, stoga postoje napitci koje igrač može kupiti sa novčićima u trgovini. Putem inventara igrač može iskoristiti te napitke kako bi nadopunio svoje zdravlje, tj. povećao si broj HP-a.
+
+## Oružja
+
+## Trgovina
+
+## Game over zaslon
+Kada glavni lik izgubi sve svoje bodove zdravlja, igrač izgubi igricu te mu se pojavi _Game over_ zaslon. Na ovom zaslonu prikažu se dva izbora igraču - "Play again" i "Exit". Ako igrač klikne na "Play again", bit će odveden glavni izbornik gdje će moći ponovno pokrenuti igricu. U suprotnom, ako igrač se odluči za gumb "Exit", on će izaći iz igrice.

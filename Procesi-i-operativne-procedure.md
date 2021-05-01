@@ -35,3 +35,7 @@ Ovdje je prikazana PERT tablica sa predviđenim vremenom za svaki pojedini zadat
 | J | Programiranje interakcije s predmetima | 20h | 36 | 56 | * | C, D, F |
 | K | Programiranje mogućnosti pauziranja i nastavljanja | 3h | 33 | 36 |  | D, G |
 | L | Snimanje/pronalaženje i ukomponiranje zvučnih efekata | 24h | 56 | 80 | * | H, I, J, K |
+
+# Use case dijagram
+
+# Class dijagram

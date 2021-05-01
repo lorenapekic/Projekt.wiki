@@ -14,3 +14,6 @@ Postoji četiri vrste neprijatelja koji se razlikuju svojim grafičkim dizajnom.
 
 ## Inventar
 Inventar predstavlja funkciju kojom igrač tijekom igre može spremiti određeni broj predmeta, točnije napitaka za nadopunjavanje zdravlja, te može vidjeti broj novčića koji posjeduje.
+
+## Sistem zdravlja
+Glavni lik, kao i svaki od generiranih neprijatelja, sadrži određen broj bodova koji predstavljaju njegovo zdravlje. Kada glavni lik primi udarac, njegovi bodovi zdravlja se smanje za broj bodova koji predstavlja jačinu napada tog neprijatelja. Isto tako vrijedi da kada glavni lik udari neprijatelja, njegovi bodovi zdravlja će se smanjiti za broj bodova koji predstavlja jačinu napada oružja koji glavni lik trenutno ima opremljenog.

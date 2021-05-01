@@ -6,6 +6,7 @@ Cilj projekta je izrada _roguelike_ računalne igrice _Whiskered Away_ u sklopu 
 
 * [[Opis igre| Opis igre]]
   * [[Izbornik i postavke| Izbornik i postavke]]
+* [[Alati | Alati]]
 * [[Procesi i operativne procedure| Procesi i operativne procedure]]
   * [[Članovi i zaduženja| Članovi i zaduženja]]
 * [[Problemi| Problemi]]

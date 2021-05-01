@@ -1,3 +1,5 @@
+# Operativne procedure
+
 Sastanci među članovima redovito se održavaju tri puta tjedno, u terminima koji odgovaraju svim članovima koji su potrebni na zadanom sastanku. Sljedeća tablica opisuje pojedine sastanke koji se vrše tijekom tjedna, njihov cilj, vrijeme izvođenja, platforma i način na koji se izvodi te sudionici koji su dužni biti prisutni na sastanku.
 
 | Cilj sastanka | Vrijeme | Platforma | Sudionici |
@@ -8,3 +10,28 @@ Sastanci među članovima redovito se održavaju tri puta tjedno, u terminima ko
 | *Debuggiranje, rad na kodu | Po potrebi | Discord - glasovni poziv/dijeljenje zaslona | Član koji treba pomoć + dostupni članovi |
 
 *Nakon izvanrednih sastanaka u kojem određeni članovi rade na programskom problemu, sam problem te način na koji se riješio dokumentira se u [[Problemima|Problemi]].
+
+# WBS stablo
+
+<a href="WBS stablo"><img src="https://user-images.githubusercontent.com/46602207/116788297-139a3400-aaa9-11eb-9bde-4e3f1aa6b355.jpg" height="800" width="1000" ></a><p>
+
+# PERT dijagram
+
+<a href="PERT dijagram"><img src="https://user-images.githubusercontent.com/46602207/116788618-e484c200-aaaa-11eb-8391-173719219731.png" height="400" width="600" ></a><p>
+
+Ovdje je prikazana PERT tablica sa predviđenim vremenom za svaki pojedini zadatak. Ukupno trajanje rada na projektu iznosilo bi 175 sati, u slučaju bez kašnjenja na zadacima.
+
+| Oznaka | Ime | Trajanje | Početno apsolutno vrijeme |Završno apsolutno vrijeme | Kritični put | Preduvjeti |
+| ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- |
+| A | Planiranje i specifikacija zahtjeva | 6h | 0 | 6 | * | / |
+| B | Dizajn likova | 6h | 6 | 12 | * | A |
+| C | Dizajn itema | 20h | 6 | 26 |  | A |
+| D | Dizajn izbornika | 16h | 6 | 22 |  | A |
+| E | Dizajn mape i okruženja | 12h | 6 | 18 |  | A |
+| F | Animacije likova | 24h | 12 | 36 | * | B |
+| G | Programiranje nasumičnog generiranja sobe | 15h | 18 | 33 |  | E |
+| H | Programiranje kretanja | 12h | 36 | 48 |  | F |
+| I | Programiranje borbe | 17h | 36 | 53 |  | F |
+| J | Programiranje interakcije s predmetima | 20h | 36 | 56 | * | C, D, F |
+| K | Programiranje mogućnosti pauziranja i nastavljanja | 3h | 33 | 36 |  | D, G |
+| L | Snimanje/pronalaženje i ukomponiranje zvučnih efekata | 24h | 56 | 80 | * | H, I, J, K |

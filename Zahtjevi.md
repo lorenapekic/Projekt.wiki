@@ -1,0 +1,16 @@
+## Glavni izbornik
+Pri uključenju igrice prvi ekran koji dočeka igrača je izbornik u kojem igrač ima izbor započeti igricu (pri čemu može namjestiti težinu igrice i odabrati dizajn glavnog lika kojim igrač upravlja), izaći iz igrice ili otići u postavke.
+
+## Postavke
+Igrač ima mogućnost pristupiti postavkama dok je u izborniku, te tijekom same igrice. U postavkama igrač može namjestiti jačinu zvuka.
+
+## Mapa
+
+## Glavni lik
+Glavnog lika predstavlja mačka kojom igrač može kontrolirati putem određenih tipki na tipkovnici. Osim kretanja u četiri smjera (sjever, istok, jug i zapad), glavni lik može napadati neprijatelje, opremiti izabrano oružje putem inventara, te iskoristiti napitak koji povisi zdravlje glavnom liku.
+
+## Neprijatelji
+Postoji četiri vrste neprijatelja koji se razlikuju svojim grafičkim dizajnom. Svaka vrsta neprijatelja ima svoj vlastiti način napada i statistiku (jačina napada, zdravlje, brzina). Što je igrač bliže zadnjoj sobi na mapi, to je veći broj neprijatelja prisutan u sobi. Svaki od neprijatelja bit će prikazan svojom instancom klase.
+
+## Inventar
+Inventar predstavlja funkciju kojom igrač tijekom igre može spremiti određeni broj predmeta, točnije napitaka za nadopunjavanje zdravlja, te može vidjeti broj novčića koji posjeduje.

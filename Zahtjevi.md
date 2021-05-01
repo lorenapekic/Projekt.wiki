@@ -16,7 +16,7 @@
 
 | F3 | |
 | ------------- | ------- |
-| Cilj | Program će sadržavati raznovrsne neprijatelja. |
+| Cilj | Program će sadržavati raznovrsne neprijatelje. |
 | Opis | Postoji četiri vrste neprijatelja koji se razlikuju svojim grafičkim dizajnom. Svaka vrsta neprijatelja ima svoj vlastiti način napada i statistiku (jačina napada, zdravlje, brzina). Što je igrač bliže zadnjoj sobi na mapi, to je veći broj neprijatelja prisutan u sobi. Svaki od neprijatelja bit će prikazan svojom instancom klase. |
 | Razlog | Poboljšanje korisničkog iskustva |
 | Zavisnosti | F1 |

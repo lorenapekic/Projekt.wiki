@@ -16,22 +16,22 @@
 
 | F3 | |
 | ------------- | ------- |
-| Cilj | Program će sadržavati mnogo tipova neprijatelja. |
+| Cilj | Program će sadržavati raznovrsne neprijatelja. |
 | Opis | Postoji četiri vrste neprijatelja koji se razlikuju svojim grafičkim dizajnom. Svaka vrsta neprijatelja ima svoj vlastiti način napada i statistiku (jačina napada, zdravlje, brzina). Što je igrač bliže zadnjoj sobi na mapi, to je veći broj neprijatelja prisutan u sobi. Svaki od neprijatelja bit će prikazan svojom instancom klase. |
 | Razlog | Poboljšanje korisničkog iskustva |
 | Zavisnosti | F1 |
 
 | F4 | |
 | ------------- | ------- |
-| Cilj | Program će sadržavati velik broj tipova soba. |
-| Opis |  |
+| Cilj | Program će sadržavati različite sobe. |
+| Opis | Prostorije unutar kojih će se igrač nalaziti će biti različitih dimenzija, izgleda i namjena. |
 | Razlog | Poboljšanje korisničkog iskustva |
 | Zavisnosti | F1 |
 
 | F5 | |
 | ------------- | ------- |
 | Cilj | Program će koristiti algoritam za nasumični razmještaj soba i neprijatelja. |
-| Opis |  |
+| Opis | Virtualni prostor u kojem će se igrač nalaziti će biti nasumično generiran za svako pokretanje igrice. |
 | Razlog | Osnovna značajka "roguelike" igara |
 | Zavisnosti | F1, F3, F4 |
 

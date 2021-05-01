@@ -42,6 +42,8 @@ Ovdje je prikazana PERT tablica sa predviđenim vremenom za svaki pojedini zadat
 
 # Class dijagram
 
+![Class dijagram](https://user-images.githubusercontent.com/77245673/116794168-5967f400-aacb-11eb-9467-f6efaf1ff6d3.png)
+
 # Tehničko oblikovanje
 ### Arhitektonski obrazac
 Pri izradi igrice koristit ćemo se arhitektonskim obrascem poznatim pod nazivom MVVM arhitektura. **Model-view-viewmodel** (MVVM) softverski je arhitektonski obrazac koji će nam olakšati odvajanje razvoja grafičkog korisničkog sučelja igrice od razvoja poslovne logike ili back-end logike. Tako ćemo podijeliti zadatke u grupi kako bi se određeni članovi više usredotočili na grafički dio izrade koda, a ostali na logici iza programa.

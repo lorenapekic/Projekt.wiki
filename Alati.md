@@ -6,7 +6,8 @@
 * SquidLib - knjižnica koja se koristi u kombinaciji s libGDX-om te sadrži alate za generaciju mape, pathfinding i sl.
 
 ## Dizajn i animacije
-* Piskel - web alat za uređivanje pixel slika i spriteova
+* Piskel - web alat za uređivanje slika i spriteova u pikseliziranom stilu
+* Tiled - program za stvaranje i uređivanje pozadina i tekstura
 
 ## Zvuk
 

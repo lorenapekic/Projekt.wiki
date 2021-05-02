@@ -2,7 +2,7 @@ _Whiskered Away_ je _roguelike_ tip igre u kojoj igrač upravlja likom i istraž
 
 Cilj igrača je dospjeti do zadnje sobe u tamnici te pobijediti glavnog neprijatelja u borbi.
 
-Igrač ima mogućnost upravljati svojim likom u igrici tako da ga pokreće u četiri različita smjera (lijevo, desno, gore, dole) pomoću odgovarajućih tipki na tipkovnici. Glavni lik također može napasti neprijatelje i/ili izbjegavati ih. Kada god lik primi udarac od neprijatelja, njegovo zdravlje se smanji za određen postotak.
+Igrač ima mogućnost upravljati svojim likom u igrici tako da ga pokreće u četiri različita smjera (lijevo, desno, gore, dolje) pomoću odgovarajućih tipki na tipkovnici. Glavni lik također može napasti neprijatelje i/ili izbjegavati ih. Kada god lik primi udarac od neprijatelja, njegovo zdravlje se smanji za određeni postotak.
 
 ## Kontrole
 * A - lik se pokrene u lijevu stranu

@@ -42,17 +42,24 @@ Ovdje je prikazana PERT tablica sa predviđenim vremenom za svaki pojedini zadat
 | L | Snimanje/pronalaženje i ukomponiranje zvučnih efekata | 24h | 56 | 80 | * | H, I, J, K |
 </details>
 
-# Use case dijagram
+# Dijagram korištenja (use case diagram)
 <details>
 <summary>Prikaži</summary>
 <a href="Use case dijagram"><img src="https://user-images.githubusercontent.com/46602207/116789350-af7a6e80-aaae-11eb-8d73-f35aed958a10.jpg"  ></a><p>
 </details>
 
-# Class dijagram
+# Dijagram aktivnosti (activity diagram)
+<details>
+<summary>Prikaži</summary>
+<a href="Activity dijagram"><img src="https://user-images.githubusercontent.com/46602207/116827530-a61a0080-ab99-11eb-81ad-e48901d7242a.png"  ></a><p>
+</details>
+
+# Dijagram razreda (class diagram)
 <details>
 <summary>Prikaži</summary>
 <a href="Class dijagram"><img src="https://user-images.githubusercontent.com/77245673/116794168-5967f400-aacb-11eb-9467-f6efaf1ff6d3.png"></a>
 </details>
+
 
 # Tehničko oblikovanje
 ### Arhitektonski obrazac

@@ -7,4 +7,4 @@ Sadržaj:
 - [[Procesi, operativne procedure i tehničko oblikovanje]]
   - [[Članovi i zaduženja]]
 - [[Problemi]]
-- [[Mjerenje i testiranje]]
+- [[Mjerenje i testiranje koda]]

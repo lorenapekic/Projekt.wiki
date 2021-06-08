@@ -9,5 +9,4 @@ Igrač ima mogućnost upravljati svojim likom u igrici tako da ga pokreće u če
 * S - lik se pokrene u donju stranu
 * D - lik se pokrene u desnu stranu
 * W - lik se pokrene u gornju stranu
-* Q - napad
-* E - pristup inventaru u kojem se nalaze napitci i drugi predmeti
+* SPACE - napad
